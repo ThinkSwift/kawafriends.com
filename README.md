@@ -1,5 +1,14 @@
 # kawafriends.com
 
+**Folded for good 2026-12-24 (RDM-cp-sm-kf-fold-for-good; folded on 2026-12-12 and back for ten days before that).**
+Kawa Friends and Kawa Friends Plus were removed from sale in every storefront. The site keeps only what installed
+copies link to: `/privacy/` and `/support/` (with `page.css` and the favicons). `/` and `404.html` are a noindex page
+that sends people to swiftian.com. Kawa Friends left the Swiftian bar on every site, and its family pill (EA, CP, SM,
+Mu) is gone: EA and Mu stand alone on swiftian.com. The server goes off on 2027-01-24 (friends in their own words,
+Send feedback): the help page says so from that day.
+
+## Before the fold
+
 Pre-launch page for Kawa Friends, served by GitHub Pages from `main` (root).
 
 - Standalone site: no shared Swiftian app menu, footer markup or cross-site links (founder 2026-11-11).
